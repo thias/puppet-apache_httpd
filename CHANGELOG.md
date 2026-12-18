@@ -1,3 +1,5 @@
+* Fix legacy facts.
+
 #### 2015-04-28 - 1.0.0
 * Fix OS version check for Puppet 4.
 * Replace Modulefile with metadata.json.

@@ -1,8 +1,8 @@
 class apache_httpd::params {
 
-  case $::operatingsystem {
+  case $facts['os']['name'] {
     'RedHat','CentOS','Scientific': {
-      if versioncmp($::operatingsystemrelease, '7') >= 0 {
+      if versioncmp($facts['os']['release']['major'], '7') >= 0 {
         $httpd_version = '2.4'
         $service_restart = '/bin/systemctl reload httpd.service'
       } else {
